@@ -1004,7 +1004,7 @@ li.texto-footer{
 }
 /*responsive peliculas*/
 /*tablet*/
-@media (max-width: 900px){
+@media (max-width: 700px){
   .movies {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
