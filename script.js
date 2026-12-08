@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
       lightbox.classList.add('active');
 
       const imgGrande = document.createElement('img');
-      // Usa el atributo data-full si existe, si no, usa el src normal
+      
       imgGrande.src = img.dataset.full || img.src;
       imgGrande.alt = img.alt;
 

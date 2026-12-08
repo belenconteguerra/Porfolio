@@ -342,7 +342,7 @@ h3.info-basica{
 
 
 
-/* Lightbox */
+/* Lightbox  esto es lo de la galeria*/
 #lightbox {
   position: fixed;
   display: none;
@@ -429,6 +429,17 @@ h3.info-basica{
   font-size: 20px;
   line-height: 40px;
 }
+
+.info h2{
+  font-family: "anta";
+  font-size: 50px;
+  color: var(--verde);
+}
+
+.peli :hover{
+  color: var(--rosa);
+}
+
 
 /* Main Contacto */
 
@@ -556,6 +567,50 @@ a.boton2:hover{
   width: 45px;
   height: 42px;
 }
+
+/* Main Peliculas*/
+
+.movies h1{
+  font-family: "anta";
+  font-size: 70px;
+  color: var(--color-texto);
+  text-align: center;
+}
+
+
+.nombres h2{
+  display:inline-flex;
+  margin-inline: 25px;
+  padding: 20px;
+  background-color: var(--verde);
+  border-radius: 20px;
+  text-align: center;
+  font-family: "anta";
+  font-size: 38px;
+  color: var(--negro);
+  margin-left: 57px;
+}
+
+.cartelera{
+  display: inline-flex;
+  gap: 27px;
+  margin-left: 50px;
+}
+
+.resumenes h3{
+  display: inline-flex;
+  max-inline-size: 220px;
+  margin-inline: 10px;
+  padding: 15px;
+  background-color: var(--azulel-elementos);
+  border-radius: 20px;
+  text-align: center;
+  font-family: "baelow regular";
+  font-size: 22px;
+  color: var(--color-texto);
+  margin-left: 30px;
+}
+
 
 /* Footer */
 footer{
@@ -946,5 +1001,68 @@ li.texto-footer{
         font-size: 25px;
     }
 }
+/*responsive galeria*/
+/*tablet y movil*/
+@media (max-width: 900px){
+  .movies {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 1.5rem;
+    padding: 0 1.5rem;
+  }
+
+  .movies > h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  .nombres,
+  .cartelera,
+  .resumenes {
+    display: contents;
+  }
+
+  /* Fila 1 */
+  .nombres h2:nth-child(1) { grid-row: 2; grid-column: 1; }
+  .cartelera img:nth-child(1) { grid-row: 3; grid-column: 1; }
+  .resumenes h3:nth-child(1) { grid-row: 4; grid-column: 1; }
+
+  .nombres h2:nth-child(2) { grid-row: 2; grid-column: 2; }
+  .cartelera img:nth-child(2) { grid-row: 3; grid-column: 2; }
+  .resumenes h3:nth-child(2) { grid-row: 4; grid-column: 2; }
+
+  /* Fila 2 */
+  .nombres h2:nth-child(3) { grid-row: 5; grid-column: 1; }
+  .cartelera img:nth-child(3) { grid-row: 6; grid-column: 1; }
+  .resumenes h3:nth-child(3) { grid-row: 7; grid-column: 1; }
+
+  .nombres h2:nth-child(4) { grid-row: 5; grid-column: 2; }
+  .cartelera img:nth-child(4) { grid-row: 6; grid-column: 2; }
+  .resumenes h3:nth-child(4) { grid-row: 7; grid-column: 2; }
+
+  /* Fila 3*/
+  .nombres h2:nth-child(5) { grid-row: 8; grid-column: 1; }
+  .cartelera img:nth-child(5) { grid-row: 9; grid-column: 1; }
+  .resumenes h3:nth-child(5) { grid-row: 10; grid-column: 1; }
+
+  .nombres h2:nth-child(6) { grid-row: 8; grid-column: 2; }
+  .cartelera img:nth-child(6) { grid-row: 9; grid-column: 2; }
+  .resumenes h3:nth-child(6) { grid-row: 10; grid-column: 2; }
+
+  .cartelera img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .nombres h2{
+    text-align: center;
+  }
+  .resumenes h3 {
+    font-size: 25px;
+    max-inline-size: 300px;
+  }
+}
+
 
 
