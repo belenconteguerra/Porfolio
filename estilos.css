@@ -592,7 +592,7 @@ a.boton2:hover{
   margin-left: 57px;
 }
 
-.nombres h2:hover  {
+.nombres h2 :hover  {
   background-color: var(--rosa);
   font-color: var(--color-texto)
 }
