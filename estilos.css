@@ -592,6 +592,10 @@ a.boton2:hover{
   margin-left: 57px;
 }
 
+hover:nombres{
+  background-color: var(--rosa)
+}
+
 .cartelera{
   display: inline-flex;
   gap: 27px;
